@@ -1,5 +1,5 @@
 # 1000 Overseas Franchise Pvt Ltd presents the 5th Edition of RISE in Chandigarh
-# Come and leverage the opportunity to meet the most prospective business owners and investors!
+## Come and leverage the opportunity to meet the most prospective business owners and investors!
 
 
 ## June, 2015
